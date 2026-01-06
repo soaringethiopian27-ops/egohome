@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NurseryElite | Premium Manufacturing Partner for Leading Brands</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #333; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .bg-silk { background-color: #F7F5F2; }
+        .accent-gold { color: #A68B67; }
+        .border-gold { border-color: #A68B67; }
+        .btn-dark { background-color: #2D2D2D; color: white; transition: 0.4s; letter-spacing: 0.1em; }
+        .btn-dark:hover { background-color: #A68B67; transform: translateY(-2px); }
+        .product-card img { transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1); }
+        .product-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-white">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-stone-100 px-8 py-5 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-[0.2em] uppercase">NURSERY<span class="text-stone-400">ELITE</span></div>
+        <div class="hidden lg:flex space-x-12 text-[11px] font-semibold uppercase tracking-[0.2em] text-stone-500">
+            <a href="#collections" class="hover:text-stone-900 transition">Collections</a>
+            <a href="#quality" class="hover:text-stone-900 transition">Quality & Safety</a>
+            <a href="#factory" class="hover:text-stone-900 transition">The Factory</a>
+            <a href="#contact" class="hover:text-stone-900 transition">OEM/ODM Inquiry</a>
+        </div>
+        <button class="text-[10px] font-bold border-b-2 border-stone-900 pb-1 hover:text-stone-400 hover:border-stone-400 transition">CATALOGUE 2026</button>
+    </nav>
+
+    <section class="relative h-screen flex items-center bg-silk pt-20">
+        <div class="container mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <span class="accent-gold font-semibold tracking-[0.3em] text-xs uppercase mb-6 block">The Power Behind Global Brands</span>
+                <h1 class="text-5xl lg:text-7xl mb-8 leading-[1.1]">Crafting the Future of Nursery Comfort.</h1>
+                <p class="text-stone-500 text-lg mb-10 leading-relaxed max-w-lg">
+                    Specializing in premium Electric Recliner Gliders. From luxurious Bouclé textures to whisper-quiet mechanisms, we set the benchmark for ergonomic excellence.
+                </p>
+                <div class="flex items-center space-x-8">
+                    <button class="btn-dark px-10 py-4 text-[11px] uppercase font-bold">Partner With Us</button>
+                    <span class="text-stone-400 text-xs tracking-widest uppercase italic">OEM • ODM • Global Export</span>
+                </div>
+            </div>
+            <div class="relative h-[70vh] rounded-t-full overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&q=80" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="quality" class="py-24 border-b border-stone-100">
+        <div class="container mx-auto px-8">
+            <div class="grid lg:grid-cols-4 gap-12">
+                <div class="space-y-4">
+                    <h3 class="text-xl italic">OEKO-TEX® Certified</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">Every component is tested for 350+ harmful substances. 100% safe for newborns.</p>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xl italic">Whisper-Quiet Tech</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">Integrated silent motors for seamless 180° recline and 360° swivel movement.</p>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xl italic">Postpartum Support</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">Ergonomically designed to aid C-section recovery and relieve nursing fatigue.</p>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xl italic">Global Compliance</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">Fully compliant with AS/NZS, EN, and ASTM international safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-stone-900 text-white">
+        <div class="container mx-auto px-8">
+            <div class="flex flex-col lg:flex-row justify-between items-end mb-16">
+                <div class="max-w-xl">
+                    <h2 class="text-4xl mb-6">Exquisite Materials.</h2>
+                    <p class="text-stone-400 italic">We offer an extensive range of premium, customizable upholstery options to match your brand aesthetic.</p>
+                </div>
+                <div class="mt-8 lg:mt-0">
+                    <span class="text-xs tracking-[0.2em] border-b border-stone-600 pb-2">VIEW SWATCH BOOK</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="aspect-video bg-stone-800 flex items-center justify-center border border-stone-700">Premium Bouclé</div>
+                <div class="aspect-video bg-stone-800 flex items-center justify-center border border-stone-700">Velvet Touch</div>
+                <div class="aspect-video bg-stone-800 flex items-center justify-center border border-stone-700">Eco-Linen Blend</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 text-center">
+        <div class="container mx-auto px-8">
+            <h2 class="text-5xl mb-8">Ready to Elevate Your Brand?</h2>
+            <p class="text-stone-500 max-w-2xl mx-auto mb-12">
+                Join the network of premium nursery brands who trust our manufacturing expertise. From design to delivery, we are your partner in excellence.
+            </p>
+            <form class="max-w-md mx-auto space-y-4">
+                <input type="email" placeholder="Your Business Email" class="w-full border-b border-stone-300 py-4 outline-none focus:border-stone-900 transition text-center">
+                <button class="w-full btn-dark py-5 text-[11px] font-bold uppercase mt-6">Request Wholesale Pricing</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-silk border-t border-stone-200">
+        <div class="container mx-auto px-8 text-center">
+            <p class="text-[10px] tracking-[0.4em] text-stone-400 uppercase">© 2026 NurseryElite Manufacturing Co., Ltd. | Expert in iL Tutto Style Furniture</p>
+        </div>
+    </footer>
+
+</body>
+</html>
